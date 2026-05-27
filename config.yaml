@@ -1,0 +1,6 @@
+database:
+  path: data/interview.db
+
+processing:
+  dedup_threshold: 0.4
+  max_questions_per_post: 50
